@@ -209,7 +209,7 @@ function BikeDetail(
                         <div className="bike-detail-post-and-cancel-comment-buttons-container">
                             <Button
                                 type="submit"
-                                name="Post comment"
+                                name="Post Comment"
                                 variant="button-main"
                                 disabled={disablePostCommentButton}
                             />

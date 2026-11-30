@@ -1,0 +1,8 @@
+.bike-ride-page h1, .bike-ride-page h2, .bike-ride-page p {
+    text-wrap: balance;
+    text-align: center;
+}
+
+.bike-ride-page h2 {
+    margin-bottom: 0.1rem;
+}
