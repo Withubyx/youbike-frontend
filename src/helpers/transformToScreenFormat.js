@@ -80,3 +80,44 @@ export function transformBikeTypeEnumToScreenFormat(bikeTypeEnum) {
     }
     return bikeTypeScreenFormat;
 }
+
+export function transformSurfaceTypeEnumToScreenFormat(surfaceTypeEnum) {
+    let surfaceTypeScreenFormat;
+    switch (surfaceTypeEnum) {
+        case "PAVED":
+            surfaceTypeScreenFormat = "Paved"
+            break;
+        case "COBBLESTONES":
+            surfaceTypeScreenFormat = "Cobblestones"
+            break;
+        case "GRAVEL":
+            surfaceTypeScreenFormat = "Gravel"
+            break;
+        case "SAND":
+            surfaceTypeScreenFormat = "Sand"
+            break;
+        case "MUD":
+            surfaceTypeScreenFormat = "Mud";
+            break;
+        case "ROCKY":
+            surfaceTypeScreenFormat = "Rocky"
+            break;
+    }
+    return surfaceTypeScreenFormat;
+}
+
+export function transformCountryCodeEnumToScreenFormat(countryCodeEnum) {
+    let countryCodeScreenFormat;
+    switch (countryCodeEnum) {
+        case "BE":
+            countryCodeScreenFormat = "Belgium"
+            break;
+        case "DE":
+            countryCodeScreenFormat = "Germany"
+            break;
+        case "NL":
+            countryCodeScreenFormat = "Netherlands"
+            break;
+    }
+    return countryCodeScreenFormat;
+}

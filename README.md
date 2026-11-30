@@ -1,16 +1,87 @@
-# React + Vite
+# YouBike
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+## Table of contents
+* Introduction
+* Requirements
+* Project structure
+* Installation
+* Test 
+* GitHub links
 
-Currently, two official plugins are available:
+## Introduction
+This frontend serves as a platform for Bike Companies and Cyclists to connect with each other.<br>
+Bike Companies and Cyclists can create an account and organize Bike Rides.
+Cyclists can also add their Bikes to the platform and post Comments on each others Bikes.<br>
+A YouBike-API is available to serve as the backend.
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+## Requirements
+* Node.js
+* npm
+* YouBike-API
+* Web browser
 
-## React Compiler
+## Project structure
+* YouBike
+  * src
+    * components
+      * bikeCard
+      * bikeCommentCard
+      * bikeDetail
+      * bikeRideDetail
+      * button
+      * footer
+      * formPage
+      * hamburgerMenu
+      * header
+      * input
+      * messagePage
+      * navigation
+      * navigationBar
+    * config
+      * configuration.js 
+    * constants
+      * bikeType.js
+      * inputProps.js
+      * navigationUrls.js
+    * context 
+      * AuthContext.jsx
+      * AuthContextProvider.jsx
+    * helpers
+      * checkTokenExpired.js 
+      * sorting.js
+      * transformToScreenFormat.js
+    * pages
+      * bike
+      * bikeRide
+      * bikeRides
+      * bikes
+      * createBike
+      * createBikeRide
+      * createFreeAccount
+      * home
+      * myAccount
+      * notFound
+      * signIn
+      * updateBike
+      * updateBikeRide
+      * userContentPage
+    * App.css 
+    * App.jsx
+    * index.css
+    * main.jsx
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+## Installation
+* Adjust (if needed) the base url of the YouBike API (backend) in src/config/configuration.js
+* Execute in the terminal:
+  * npm install 
+  * npm run dev
+* In a browser go to http://localhost:5173 
 
-## Expanding the ESLint configuration
+## Test users
+![test users info table](data_sql_info.png)
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+## GitHub links
+frontend:<br>
+[YouBike Frontend repository](https://github.com/Withubyx/youbike-frontend)<br>
+backend:<br>
+[YouBike Backend repository](https://github.com/Withubyx/youbike-backend)

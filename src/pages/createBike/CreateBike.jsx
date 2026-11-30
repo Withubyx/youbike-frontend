@@ -85,7 +85,7 @@ const inputPropsList = [
         inputId: "imageFile",
         inputType: "file",
         inputName: "imageFile",
-        inputLabel: "Bike image *",
+        inputLabel: "Bike image (jpeg) *",
         validationRules: {
             required: {
                 value: true,

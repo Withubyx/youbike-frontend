@@ -5,6 +5,7 @@ import Bike from "./pages/bike/Bike.jsx";
 import Bikes from "./pages/bikes/Bikes.jsx";
 import CreateBike from "./pages/createBike/CreateBike.jsx";
 import UpdateBike from "./pages/updateBike/UpdateBike.jsx";
+import BikeRide from "./pages/bikeRide/BikeRide.jsx";
 import BikeRides from "./pages/bikeRides/BikeRides.jsx";
 import CreateBikeRide from "./pages/createBikeRide/CreateBikeRide.jsx";
 import UpdateBikeRide from "./pages/updateBikeRide/UpdateBikeRide.jsx";
@@ -62,6 +63,7 @@ function App() {
                         : <Navigate to={navigationUrls.find(url => url.id === 'Sign In').url} />
                 }
             />
+            <Route path={navigationUrls.find(url => url.id === 'Bike Ride').url} element={<BikeRide />} />
             <Route path={navigationUrls.find(url => url.id === 'Bike Rides').url} element={<BikeRides />} />
             <Route
                 path={navigationUrls.find(url => url.id === 'Create Bike Ride').url}

@@ -4,6 +4,7 @@ const navigationUrls = [
     {id: 'Bikes', url: '/bikes'},
     {id: 'Create Bike', url: '/create-bike'},
     {id: 'Update Bike', url: '/bikes/:bikeId/update'},
+    {id: 'Bike Ride', url: '/bike-rides/:bikeRideId'},
     {id: 'Bike Rides', url: '/bike-rides'},
     {id: 'Create Bike Ride', url: '/create-bike-ride'},
     {id: 'Update Bike Ride', url: '/bike-rides/:bikeRideId/update'},
